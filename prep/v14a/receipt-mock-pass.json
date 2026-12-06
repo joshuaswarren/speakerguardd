@@ -1,0 +1,102 @@
+{
+  "row": "V14a",
+  "selfcheck_head": "90a2589f1d456fed691fae5a3d85bb4ca870bfab",
+  "script_sha256": "56a99f474fa485b5fc7c827a53e35db5dfe927bf2add21a0c2e3d1c871414dcd",
+  "host": "omp-studio-local",
+  "timestamp": "2026-12-06T00:11:58Z",
+  "verdict": "pass",
+  "checks": [
+    {
+      "name": "pcm_format",
+      "expected": "S16_LE",
+      "observed": "S16_LE",
+      "pass": true
+    },
+    {
+      "name": "pcm_channels_at_least",
+      "expected": ">= 2",
+      "observed": 6,
+      "pass": true
+    },
+    {
+      "name": "pcm_rate_at_least",
+      "expected": ">= 44100",
+      "observed": 48000,
+      "pass": true
+    },
+    {
+      "name": "pcm_period_nonzero",
+      "expected": "nonzero",
+      "observed": 1024,
+      "pass": true
+    },
+    {
+      "name": "wiring_unit_channels_exact",
+      "expected": "[0,1,4,5,2,3]",
+      "observed": [
+        0,
+        1,
+        4,
+        5,
+        2,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "name": "sense_ports_cover_amps",
+      "expected": "0..n-1",
+      "observed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "name": "vi_sense_present",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "name": "k114c_still_muted",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "name": "no_unmute_or_enable_issued",
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "lv2_first_callback",
+      "expected": 2730,
+      "observed": 2730,
+      "pass": true
+    },
+    {
+      "name": "lv2_next_callback",
+      "expected": 512,
+      "observed": 512,
+      "pass": true
+    },
+    {
+      "name": "lv2_no_scratch_rounding",
+      "expected": "not 2730/512",
+      "observed": 4096,
+      "pass": true
+    },
+    {
+      "name": "lv2_no_alsa_period_rounding",
+      "expected": "not 2730/512",
+      "observed": 1024,
+      "pass": true
+    }
+  ]
+}

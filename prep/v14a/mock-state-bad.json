@@ -1,0 +1,7 @@
+{
+  "speaker_pcm": {"format": "S16_LE", "channels": 6, "rate": 48000, "period": 2730},
+  "wiring": {"unit_channels": [0, 1, 2, 3, 4, 5], "sense": [0, 1, 2, 3, 4, 5], "sense_ports": [0, 1], "vi_sense": true},
+  "k114c_muted": false,
+  "mutating_calls": 2,
+  "lv2": {"first_frames": 2730, "next_frames": 512, "scratch_size": 2730}
+}
